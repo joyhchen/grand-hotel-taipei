@@ -69,3 +69,7 @@ This independent 3D interpretation uses [The Grand Hotel Taipei](https://www.gra
 [Road geometry](dist/roads.mjs) © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Elevation estimates draw on [Taiwan Ministry of the Interior terrain data](https://data.gov.tw/dataset/35430) via [OsmHackTW](https://github.com/OsmHackTW/terrain-rgb).
 
 [Three.js](https://threejs.org/) is included under its [MIT license](dist/LICENSE).
+
+---
+
+*This project is a test of Astra 6.3.*
