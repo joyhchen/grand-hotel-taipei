@@ -1,22 +1,26 @@
 # The Grand Hotel, Taipei · 圓山大飯店
 
-[**Walk uphill from the gate**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#gate)  ·  [**Watch the 28-second film**](media/Grand-Hotel-Taipei-28s.mp4?raw=true)  ·  [**Step into the lobby**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#lobby)
+[**Explore the 3D tour**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#gate) · [**Watch the 28-second film**](media/Grand-Hotel-Taipei-28s.mp4?raw=true) · [**Step into the lobby**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#lobby)
 
-[![Watch the 28-second walkthrough. An aerial view of the Grand Hotel and its gardens on Yuanshan.](media/exterior.jpg)](media/Grand-Hotel-Taipei-28s.mp4?raw=true)
+[![Watch the film. The Grand Hotel’s golden roof and red balconies rise above the gardens on Yuanshan.](media/exterior.jpg?v=2)](media/Grand-Hotel-Taipei-28s.mp4?raw=true)
 
-Start beneath the ceremonial gate and follow the curved driveway up Yuanshan. At the entrance, turn around to see Taipei 101 across the city. Inside, walk under the painted lobby ceiling, visit Yuan Yuan, or take the lift to the guest floor.
+Soong Mei-ling, known as Madame Chiang, [founded the Grand Hotel in 1952](https://www.grand-hotel.org/EN/official/about.aspx?gh=TP) on Yuanshan, overlooking Taipei’s Keelung River. Architect Yang Cho-cheng took inspiration from the Hall of Supreme Harmony in Beijing’s Forbidden City, bringing Chinese palace architecture to a 14-story hotel. At 87 meters, the main building was [Taiwan’s tallest building from 1973 to 1981](https://www.taipeitimes.com/News/feat/archives/2024/03/28/2003815572).
 
-[![The view from the front doors toward Taipei 101 at dusk](media/skyline.jpg)](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#entrance)
+## From the front doors
+
+[![Daylight view over a stone guardian lion’s shoulder toward Taipei 101, with the ceremonial gate below and mountains beyond the city.](media/skyline.jpg?v=2)](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#entrance)
+
+Step out between the [guardian lions](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#entrance) and look across the city toward Taipei 101. The gold roof below marks the gate where the uphill walk begins.
 
 ## Inside the tour
 
-| [Ceremonial gate](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#gate) | [Balconies above the driveway](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#exterior) |
-| --- | --- |
-| ![Looking uphill through the entrance gate](media/gate.jpg) | ![Recessed balconies wrap around the corner](media/corner.jpg) |
-| [**Grand lobby**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#lobby) | [**Horizon twin**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#twin) |
-| ![Red carpet leading to the grand staircase](media/lobby.jpg) | ![Twin beds facing a balcony and the city](media/twin.jpg) |
-| [**Yuan Yuan**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#dining) | [**Corner suite bathroom**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#suite-bath) |
-| ![Tea and dim sum in the dining room](media/dining.jpg) | ![Double vanity, soaking tub and shower](media/bathroom.jpg) |
+| [Ceremonial gate](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#gate) | [Front entrance](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#entrance) |
+| :---: | :---: |
+| ![The illuminated hotel framed by the gate and its gold lettering at dusk](media/gate.jpg?v=2) | ![A carved stone lion beside the red carpet under the lanterns](media/corner.jpg?v=2) |
+| [**Grand lobby**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#lobby) | [**Yuan Yuan**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#dining) |
+| ![The painted ceiling, vermilion columns and twin staircases of the lobby](media/lobby.jpg?v=2) | ![Tea, steamed buns and blue-and-white porcelain on a round dining table](media/dining.jpg?v=2) |
+| [**Horizon twin**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#twin) | [**Corner suite bathroom**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#suite-bath) |
+| ![A single lamp between two beds under paired landscape paintings](media/twin.jpg?v=2) | ![Orchids beside a double vanity, with a soaking tub beyond](media/bathroom.jpg?v=2) |
 
 Drag to look around. Tap the floor to walk, use the on-screen arrows, or move with WASD. Switch between daylight and dusk with the sun or moon button. Try the [windowless Economy double](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#economy) to see how it differs from the balcony rooms.
 
@@ -36,7 +40,7 @@ Open [localhost:8000](http://localhost:8000/#gate) in a modern browser. The tour
 - [dist/lighting.mjs](dist/lighting.mjs) handles the WebGL lighting and mirror passes. The tour also includes a software renderer for browsers without WebGL 2.
 - [dist/baths.mjs](dist/baths.mjs) and [dist/porcelain.mjs](dist/porcelain.mjs) model the three en suites and their fixtures.
 - [models/](models/) contains the Blender generators for the guardian lions, lanterns and roof tiles. The packed meshes are checked into `dist/` and decoded with `DecompressionStream`.
-- [media/](media/) contains the 1920 × 1080 film at 24 fps and stills from the same walkthrough.
+- [media/](media/) contains the 1920 × 1080 film at 24 fps and eight stills rendered separately for this gallery. The four interior views use the tour’s geometry with custom lighting and materials in Blender Cycles.
 
 <details>
 <summary>Rebuild a Blender asset</summary>
