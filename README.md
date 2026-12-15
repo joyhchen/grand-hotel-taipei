@@ -14,7 +14,7 @@ Soong Mei-ling, known as Madame Chiang, [founded the Grand Hotel in 1952](https:
 
 Step out between the [guardian lions](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#entrance) and look across the city toward Taipei 101. The gold roof below marks the gate where the uphill walk begins.
 
-In China, pairs of stone lions (石獅) have symbolized protection since at least the Han dynasty. The lions in the Grand Hotel’s garden plaza predate the hotel itself. According to the hotel, Japanese authorities required the Lin family of Banqiao to provide the pair for the Shinto shrine that once stood on this hill.
+Pairs of stone lions (石獅) have symbolized protection since at least the Han dynasty. The lions in the Grand Hotel’s garden plaza predate the hotel itself. According to the hotel, Japanese authorities required the Lin family of Banqiao to provide the pair for the Shinto shrine that once stood on this hill.
 
 *Sources — [The Metropolitan Museum of Art, “Guardian Lion”](https://www.metmuseum.org/art/collection/search/49575) · [The Grand Hotel, “Stone Lions from the Lin family”](https://www.grand-hotel.org/EN/official/about-floor.aspx?gh=TP)*
 
