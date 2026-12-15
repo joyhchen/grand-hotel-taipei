@@ -6,6 +6,8 @@
 
 Soong Mei-ling, known as Madame Chiang, [founded the Grand Hotel in 1952](https://www.grand-hotel.org/EN/official/about.aspx?gh=TP) on Yuanshan, overlooking Taipei’s Keelung River. Architect Yang Cho-cheng took inspiration from the Hall of Supreme Harmony in Beijing’s Forbidden City, bringing Chinese palace architecture to a 14-story hotel. At 87 meters, the main building was [Taiwan’s tallest building from 1973 to 1981](https://www.taipeitimes.com/News/feat/archives/2024/03/28/2003815572).
 
+*Source — David Frazier, [“Taiwan’s foundational building boom”](https://www.taipeitimes.com/News/feat/archives/2024/03/28/2003815572), Taipei Times, March 28, 2024, “Chinese Designs” section.*
+
 ## From the front doors
 
 [![Daylight view over a stone guardian lion’s shoulder toward Taipei 101, with the ceremonial gate below and mountains beyond the city.](media/skyline.jpg?v=2)](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#entrance)
