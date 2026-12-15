@@ -1,6 +1,6 @@
 # The Grand Hotel, Taipei · 圓山大飯店
 
-[**Explore the 3D tour**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#gate) · [**Watch the 28-second film**](media/Grand-Hotel-Taipei-28s.mp4?raw=true) · [**Step into the lobby**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#lobby)
+[**Explore the 3D tour**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#gate) · [**Watch the 28-second film**](media/Grand-Hotel-Taipei-28s.mp4?raw=true) · [**Step into the lobby**](https://yuanshan-in-miniature.chjzzzz.chatgpt.site/#lobby) · [**See real photos**](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_Taipei)
 
 [![Watch the film. The Grand Hotel’s golden roof and red balconies rise above the gardens on Yuanshan.](media/exterior.jpg?v=2)](media/Grand-Hotel-Taipei-28s.mp4?raw=true)
 
