@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Grand Hotel Taipei · A walk through Yuanshan</title>
+<meta name="theme-color" content="#261611">
+<link rel="modulepreload" href="./three.js">
+<link rel="modulepreload" href="./guardian-mesh.mjs">
+<link rel="modulepreload" href="./lantern-mesh.mjs">
+<link rel="modulepreload" href="./eave-mesh.mjs">
+<link rel="stylesheet" href="tour.css">
+</head>
+<body>
+<canvas aria-hidden="true" id="sky"></canvas><main id="stage" aria-label="3D architectural tour. Drag to look around. Use the up and down arrows to move." tabindex="0"></main>
+<div id="shade"></div>
+<header>
+<svg class="seal" viewBox="0 0 54 54" aria-hidden="true"><rect x="1" y="1" width="52" height="52" rx="4"/><path d="M6 20Q16 23 21 13L20 10L22 12H32L34 10L33 13Q38 23 48 20L44 24H10ZM10 27H44M13 28V41M18 28V41M23 28V41M31 28V41M36 28V41M41 28V41M9 42H45M7 45H47M11 32H43M11 36H43"/></svg>
+<div>The Grand Hotel<small>TAIPEI <i></i> 圓山大飯店</small></div>
+</header>
+<div id="actions">
+<button id="night" title="Switch between day and night" aria-label="Switch between day and night"></button>
+<button id="info" aria-label="About this scene" title="About this scene"></button>
+</div>
+<button id="pin" hidden></button>
+<nav aria-label="Explore the hotel"><button>Exterior</button><button>Lobby</button><button>Yuan Yuan</button></nav>
+<div id="rail">
+<button title="Zoom in" aria-label="Zoom in"></button><button title="Zoom out" aria-label="Zoom out"></button><button title="Reset view" aria-label="Reset view"></button>
+</div>
+<article hidden><button id="close" aria-label="Close"></button><small>THE GRAND HOTEL · TAIPEI</small><h2></h2><p></p><p class="fine">This is a 3D interpretation. The floor plan, terrain and views are approximate.</p><a id="source" target="_blank" rel="noopener">Hotel reference ↗</a><p class="fine">The road curves and paths follow <a target="_blank" rel="noopener" href="https://www.openstreetmap.org/way/82994336">OpenStreetMap</a>. Heights were estimated from <a target="_blank" rel="noopener" href="https://data.gov.tw/dataset/35430">Taiwan Ministry of the Interior</a> terrain data via <a target="_blank" rel="noopener" href="https://github.com/OsmHackTW/terrain-rgb">OsmHackTW</a>. Lane widths, planting and the skyline are approximate. <a href="roads.mjs" download>Local map data</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a></p><div id="renderer"></div></article>
+<div id="tools"><svg viewBox="0 0 24 24"><path d="M19.4 10c0 4.4-7.4 11-7.4 11S4.6 14.4 4.6 10A7.4 7.4 0 1 1 19.4 10Z"/><circle cx="12" cy="10" r="2.6"/></svg><select id="places" aria-label="Jump to location"></select><svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg></div>
+<button id="turn" title="Turn around" aria-label="Turn around"><svg viewBox="0 0 24 24"><path d="M5 10C5 4 19 4 19 13c0 7-11 7-14 3M2 7l3 4 4-3"/></svg></button>
+<canvas id="map" hidden width="380" height="370" aria-label="Floor plan"></canvas>
+<div id="marker" hidden></div>
+<div id="pad" hidden><button data-key="w" aria-label="Walk forward"></button><button data-key="a" aria-label="Step left"></button><button data-key="s" aria-label="Walk backward"></button><button data-key="d" aria-label="Step right"></button></div>
+<footer></footer>
+<a id="attribution" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>
+<script type="module" src="tour.mjs"></script></body></html>
